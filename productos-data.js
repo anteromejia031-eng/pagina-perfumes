@@ -1,0 +1,128 @@
+const offerSlugs = new Set([
+  "lattafa-asad",
+  "lattafa-khamrah",
+  "lattafa-yara",
+  "afnan-9-pm",
+  "armaf-club-de-nuit-intense-man",
+  "rasasi-hawas-for-him",
+  "swiss-arabian-shaghaf-oud",
+  "al-haramain-amber-oud-gold-edition",
+  "lattafa-bade-e-al-oud-sublime",
+  "lattafa-oud-for-glory",
+  "lattafa-honor-glory",
+  "lattafa-eclaire",
+  "french-avenue-mandarin-sky",
+  "french-avenue-liquid-brun",
+  "french-avenue-spectre-ghost",
+  "french-avenue-vulcan-feu",
+  "french-avenue-royal-blend",
+  "fragrance-world-after-effect",
+  "fragrance-world-star-men-nebula",
+  "paris-corner-khair-pistachio",
+  "paris-corner-emir-voux-elegante",
+  "khadlaj-island",
+  "khadlaj-karus-secret-musk",
+  "afnan-rare-carbon",
+  "versace-eros",
+  "dior-sauvage",
+  "carolina-herrera-good-girl",
+  "rabanne-1-million"
+]);
+
+const localImageSlugs = new Set([
+  "afnan-9-am-dive",
+  "afnan-9-pm",
+  "afnan-supremacy-not-only-intense",
+  "afnan-turathi-blue",
+  "armaf-club-de-nuit-intense-man",
+  "lattafa-ana-abiyedh-rouge",
+  "lattafa-asad-bourbon",
+  "lattafa-asad-zanzibar",
+  "lattafa-asad",
+  "lattafa-bade-e-al-oud-amethyst",
+  "lattafa-fakhar-black",
+  "lattafa-khamrah-qahwa",
+  "lattafa-khamrah",
+  "lattafa-liam-grey",
+  "lattafa-maahir-legacy",
+  "lattafa-mayar",
+  "lattafa-nebras",
+  "lattafa-qaed-al-fursan",
+  "lattafa-yara"
+]);
+
+window.NTERO_PRODUCTS = [
+  {brand:"Lattafa",name:"Asad",category:"arab",family:"Amaderado · especiado",size:"100 ml · Eau de parfum",price:149,image:"photo-1594035910387-fea47794261f"},
+  {brand:"Lattafa",name:"Khamrah",category:"arab",family:"Dátiles · canela · vainilla",size:"100 ml · Eau de parfum",price:189,image:"photo-1592945403244-b3fbafd7f539"},
+  {brand:"Lattafa",name:"Yara",category:"arab",family:"Frutal · floral · gourmand",size:"100 ml · Eau de parfum",price:159,image:"photo-1541643600914-78b084683601"},
+  {brand:"Lattafa",name:"Bade'e Al Oud Amethyst",category:"arab",family:"Rosa · oud · ámbar",size:"100 ml · Eau de parfum",price:199,image:"photo-1595425970377-c9703cf48b6d"},
+  {brand:"Lattafa",name:"Asad Zanzibar",category:"arab",family:"Pimienta negra · agua de coco · vainilla",size:"100 ml · Eau de parfum",price:169,image:"photo-1608571423902-eed4a5ad8108"},
+  {brand:"Lattafa",name:"Asad Bourbon",category:"arab",family:"Pimienta rosa · cacao · vainilla",size:"100 ml · Eau de parfum",price:179,image:"photo-1594035910387-fea47794261f"},
+  {brand:"Lattafa",name:"Khamrah Qahwa",category:"arab",family:"Café · canela · praliné",size:"100 ml · Eau de parfum",price:199,image:"photo-1592945403244-b3fbafd7f539"},
+  {brand:"Lattafa",name:"Liam Grey",category:"arab",family:"Cardamomo · té negro · sándalo",size:"100 ml · Eau de parfum",price:189,image:"photo-1541643600914-78b084683601"},
+  {brand:"Lattafa",name:"Fakhar Black",category:"arab",family:"Manzana · lavanda · haba tonka",size:"100 ml · Eau de parfum",price:159,image:"photo-1595425970377-c9703cf48b6d"},
+  {brand:"Lattafa",name:"Maahir Legacy",category:"arab",family:"Lima · menta · ambroxan",size:"100 ml · Eau de parfum",price:199,image:"photo-1608571423902-eed4a5ad8108"},
+  {brand:"Lattafa",name:"Nebras",category:"arab",family:"Bayas rojas · cacao · vainilla",size:"100 ml · Eau de parfum",price:229,image:"photo-1594035910387-fea47794261f"},
+  {brand:"Lattafa",name:"Ana Abiyedh Rouge",category:"arab",family:"Azafrán · ámbar · almizcle",size:"60 ml · Eau de parfum",price:149,image:"photo-1592945403244-b3fbafd7f539"},
+  {brand:"Lattafa",name:"Qaed Al Fursan",category:"arab",family:"Piña · azafrán · abedul",size:"90 ml · Eau de parfum",price:139,image:"photo-1541643600914-78b084683601"},
+  {brand:"Lattafa",name:"Mayar",category:"arab",family:"Lichi · frambuesa · vainilla",size:"100 ml · Eau de parfum",price:169,image:"photo-1595425970377-c9703cf48b6d"},
+  {brand:"Afnan",name:"9 PM",category:"arab",family:"Manzana · canela · vainilla",size:"100 ml · Eau de parfum",price:199,image:"photo-1608571423902-eed4a5ad8108"},
+  {brand:"Afnan",name:"Supremacy Not Only Intense",category:"arab",family:"Piña · abedul · almizcle",size:"100 ml · Eau de parfum",price:269,image:"photo-1594035910387-fea47794261f"},
+  {brand:"Afnan",name:"Turathi Blue",category:"arab",family:"Cítricos · ámbar · almizcle",size:"90 ml · Eau de parfum",price:239,image:"photo-1592945403244-b3fbafd7f539"},
+  {brand:"Afnan",name:"9 AM Dive",category:"arab",family:"Limón · menta · cedro",size:"100 ml · Eau de parfum",price:199,image:"photo-1541643600914-78b084683601"},
+  {brand:"Armaf",name:"Club de Nuit Intense Man",category:"arab",family:"Cítricos · abedul · ámbar",size:"105 ml · Eau de toilette",price:229,image:"photo-1592945403244-b3fbafd7f539"},
+  {brand:"Armaf",name:"Club de Nuit Woman",category:"arab",family:"Rosa · pachulí · almizcle",size:"105 ml · Eau de parfum",price:219,image:"photo-1541643600914-78b084683601"},
+  {brand:"Armaf",name:"Club de Nuit Untold",category:"arab",family:"Azafrán · jazmín · ámbar",size:"105 ml · Eau de parfum",price:299,image:"photo-1595425970377-c9703cf48b6d"},
+  {brand:"Armaf",name:"Club de Nuit Milestone",category:"arab",family:"Frutas marinas · sal · maderas",size:"105 ml · Eau de parfum",price:249,image:"photo-1608571423902-eed4a5ad8108"},
+  {brand:"Rasasi",name:"Hawas for Him",category:"arab",family:"Bergamota · ciruela · ámbar",size:"100 ml · Eau de parfum",price:279,image:"photo-1595425970377-c9703cf48b6d"},
+  {brand:"Rasasi",name:"Hawas Ice",category:"arab",family:"Manzana · limón · almizcle",size:"100 ml · Eau de parfum",price:289,image:"photo-1608571423902-eed4a5ad8108"},
+  {brand:"Swiss Arabian",name:"Shaghaf Oud",category:"arab",family:"Azafrán · oud · praliné",size:"75 ml · Eau de parfum",price:249,image:"photo-1608571423902-eed4a5ad8108"},
+  {brand:"Swiss Arabian",name:"Casablanca",category:"arab",family:"Manzana · uva · caramelo",size:"100 ml · Eau de parfum",price:279,image:"photo-1594035910387-fea47794261f"},
+  {brand:"Al Haramain",name:"Amber Oud Gold Edition",category:"arab",family:"Frutas · ámbar · vainilla",size:"120 ml · Eau de parfum",price:319,image:"photo-1594035910387-fea47794261f"},
+  {brand:"Al Haramain",name:"Detour Noir",category:"arab",family:"Manzana · lavanda · vainilla",size:"100 ml · Eau de parfum",price:229,image:"photo-1592945403244-b3fbafd7f539"},
+  {brand:"Al Haramain",name:"Amber Oud Ruby Edition",category:"arab",family:"Azafrán · jazmín · ámbar",size:"120 ml · Eau de parfum",price:319,image:"photo-1541643600914-78b084683601"},
+  {brand:"Ajmal",name:"Evoke Gold for Him",category:"arab",family:"Pimienta · iris · maderas",size:"90 ml · Eau de parfum",price:229,image:"photo-1595425970377-c9703cf48b6d"},
+  {brand:"Ajmal",name:"Aristocrat for Her",category:"arab",family:"Cítricos · rosa · pachulí",size:"75 ml · Eau de parfum",price:269,image:"photo-1608571423902-eed4a5ad8108"},
+  {brand:"Maison Alhambra",name:"Tobacco Touch",category:"arab",family:"Tabaco · vainilla · especias",size:"80 ml · Eau de parfum",price:139,image:"photo-1592945403244-b3fbafd7f539"},
+  {brand:"Lattafa",name:"Bade'e Al Oud Sublime",category:"arab",family:"Manzana · lichi · vainilla",size:"100 ml · Eau de parfum",price:199,image:"photo-1594035910387-fea47794261f"},
+  {brand:"Lattafa",name:"Oud for Glory",category:"arab",family:"Azafrán · oud · pachulí",size:"100 ml · Eau de parfum",price:209,image:"photo-1595425970377-c9703cf48b6d"},
+  {brand:"Lattafa",name:"Honor & Glory",category:"arab",family:"Piña · canela · vainilla",size:"100 ml · Eau de parfum",price:189,image:"photo-1608571423902-eed4a5ad8108"},
+  {brand:"Lattafa",name:"Eclaire",category:"arab",family:"Caramelo · leche · miel",size:"100 ml · Eau de parfum",price:229,image:"photo-1541643600914-78b084683601"},
+  {brand:"French Avenue",name:"Mandarin Sky",category:"arab",family:"Mandarina · caramelo · haba tonka",size:"100 ml · Eau de parfum",price:279,image:"photo-1592945403244-b3fbafd7f539"},
+  {brand:"French Avenue",name:"Liquid Brun",category:"arab",family:"Canela · vainilla · praliné",size:"100 ml · Eau de parfum",price:289,image:"photo-1595425970377-c9703cf48b6d"},
+  {brand:"French Avenue",name:"Spectre Ghost",category:"arab",family:"Jengibre · pimienta · vainilla",size:"80 ml · Eau de parfum",price:299,image:"photo-1608571423902-eed4a5ad8108"},
+  {brand:"French Avenue",name:"Vulcan Feu",category:"arab",family:"Frutas tropicales · especias · ámbar",size:"100 ml · Eau de parfum",price:319,image:"photo-1608571423902-eed4a5ad8108"},
+  {brand:"French Avenue",name:"Royal Blend",category:"arab",family:"Coñac · canela · haba tonka",size:"100 ml · Eau de parfum",price:299,image:"photo-1594035910387-fea47794261f"},
+  {brand:"Fragrance World",name:"After Effect",category:"arab",family:"Canela · tabaco · vainilla",size:"80 ml · Eau de parfum",price:259,image:"photo-1592945403244-b3fbafd7f539"},
+  {brand:"Fragrance World",name:"Star Men Nebula",category:"arab",family:"Café · caramelo · maderas",size:"100 ml · Eau de parfum",price:229,image:"photo-1595425970377-c9703cf48b6d"},
+  {brand:"Paris Corner",name:"Khair Pistachio",category:"arab",family:"Pistacho · crema batida · vainilla",size:"100 ml · Eau de parfum",price:239,image:"photo-1541643600914-78b084683601"},
+  {brand:"Paris Corner",name:"Emir Voux Elegante",category:"arab",family:"Naranja · especias · notas amaderadas",size:"100 ml · Eau de parfum",price:239,image:"photo-1608571423902-eed4a5ad8108"},
+  {brand:"Khadlaj",name:"Island",category:"arab",family:"Piña · coco · vainilla",size:"100 ml · Eau de parfum",price:269,image:"photo-1594035910387-fea47794261f"},
+  {brand:"Khadlaj",name:"Karus Secret Musk",category:"arab",family:"Almizcle · cítricos · maderas",size:"100 ml · Eau de parfum",price:249,image:"photo-1595425970377-c9703cf48b6d"},
+  {brand:"Afnan",name:"Rare Carbon",category:"arab",family:"Cuero · violeta · maderas",size:"100 ml · Eau de parfum",price:259,image:"photo-1592945403244-b3fbafd7f539"},
+  {brand:"Versace",name:"Eros",category:"designer",family:"Menta · manzana · haba tonka",size:"100 ml · Eau de toilette",price:369,image:"photo-1541643600914-78b084683601"},
+  {brand:"Versace",name:"Dylan Blue Pour Homme",category:"designer",family:"Bergamota · incienso · almizcle",size:"100 ml · Eau de toilette",price:389,image:"photo-1595425970377-c9703cf48b6d"},
+  {brand:"Versace",name:"Bright Crystal",category:"designer",family:"Yuzu · peonía · magnolia",size:"90 ml · Eau de toilette",price:349,image:"photo-1608571423902-eed4a5ad8108"},
+  {brand:"Dior",name:"Sauvage",category:"designer",family:"Bergamota · pimienta · ambroxan",size:"100 ml · Eau de toilette",price:569,image:"photo-1594035910387-fea47794261f"},
+  {brand:"Carolina Herrera",name:"Good Girl",category:"designer",family:"Almendra · jazmín · cacao",size:"80 ml · Eau de parfum",price:499,image:"photo-1541643600914-78b084683601"},
+  {brand:"Rabanne",name:"1 Million",category:"designer",family:"Mandarina · canela · cuero",size:"100 ml · Eau de toilette",price:439,image:"photo-1592945403244-b3fbafd7f539"},
+  {brand:"Yves Saint Laurent",name:"Y Eau de Parfum",category:"designer",family:"Manzana · salvia · haba tonka",size:"100 ml · Eau de parfum",price:589,image:"photo-1595425970377-c9703cf48b6d"},
+  {brand:"Giorgio Armani",name:"Acqua di Giò Profondo",category:"designer",family:"Notas marinas · ciprés · pachulí",size:"100 ml · Eau de parfum",price:529,image:"photo-1608571423902-eed4a5ad8108"}
+].map(product => {
+  const slug = `${product.brand}-${product.name}`
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+  const regularPrice = Math.round(product.price * 1.3);
+  const onOffer = offerSlugs.has(slug);
+
+  return {
+    ...product,
+    image: localImageSlugs.has(slug) ? `imagenes/${slug}.jpg` : product.image,
+    regularPrice,
+    onOffer,
+    price: onOffer ? Math.round(regularPrice * 0.9) : regularPrice
+  };
+});
